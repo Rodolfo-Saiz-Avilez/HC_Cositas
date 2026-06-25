@@ -13,17 +13,17 @@ const TIENDA = {
 const PRODUCTOS = [
   {
     id: 1,
-    nombre: "Producto Ejemplo 1",
-    descripcion: "Descripción corta del producto. Materiales, talla, etc.",
-    precio: 9990,
+    nombre: "Crema de Manos - Yara Lataffa",
+    descripcion: "Cuida tus manos con la Crema de Manos hidratante y perfumante de Lattafa",
+    precio: 1000,
     categoria: "Categoría A",
     imagen: "https://placehold.co/400x400/e8f4f0/2d6a4f?text=Foto+1",
   },
   {
     id: 2,
-    nombre: "Producto Ejemplo 2",
-    descripcion: "Descripción corta del producto. Materiales, talla, etc.",
-    precio: 14990,
+    nombre: "Perfumero de Vidrio - 10ml",
+    descripcion: "Lleva tu esencia a todos lados con el perfumero de 10ml",
+    precio: 1200,
     categoria: "Categoría A",
     imagen: "https://placehold.co/400x400/f0e8f4/6a2d6a?text=Foto+2",
   },
