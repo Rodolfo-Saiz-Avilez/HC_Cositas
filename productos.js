@@ -1,0 +1,62 @@
+// =============================================
+//  EDITA AQUÍ TUS PRODUCTOS
+//  Agrega, elimina o modifica como quieras
+// =============================================
+
+const TIENDA = {
+  nombre: "HC Cositas",           // Nombre de tu tienda
+  descripcion: "Lo que necesitas, directo a ti", // Slogan
+  whatsapp: "56987335223",       // Tu número SIN el +, SIN espacios
+  moneda: "$",                   // Símbolo de moneda
+};
+
+const PRODUCTOS = [
+  {
+    id: 1,
+    nombre: "Producto Ejemplo 1",
+    descripcion: "Descripción corta del producto. Materiales, talla, etc.",
+    precio: 9990,
+    categoria: "Categoría A",
+    imagen: "https://placehold.co/400x400/e8f4f0/2d6a4f?text=Foto+1",
+  },
+  {
+    id: 2,
+    nombre: "Producto Ejemplo 2",
+    descripcion: "Descripción corta del producto. Materiales, talla, etc.",
+    precio: 14990,
+    categoria: "Categoría A",
+    imagen: "https://placehold.co/400x400/f0e8f4/6a2d6a?text=Foto+2",
+  },
+  {
+    id: 3,
+    nombre: "Producto Ejemplo 3",
+    descripcion: "Descripción corta del producto. Materiales, talla, etc.",
+    precio: 7490,
+    categoria: "Categoría B",
+    imagen: "https://placehold.co/400x400/f4f0e8/6a4f2d?text=Foto+3",
+  },
+  {
+    id: 4,
+    nombre: "Producto Ejemplo 4",
+    descripcion: "Descripción corta del producto. Materiales, talla, etc.",
+    precio: 19990,
+    categoria: "Categoría B",
+    imagen: "https://placehold.co/400x400/e8f0f4/2d4f6a?text=Foto+4",
+  },
+  {
+    id: 5,
+    nombre: "Producto Ejemplo 5",
+    descripcion: "Descripción corta del producto. Materiales, talla, etc.",
+    precio: 12490,
+    categoria: "Categoría C",
+    imagen: "https://placehold.co/400x400/f4e8e8/6a2d2d?text=Foto+5",
+  },
+  {
+    id: 6,
+    nombre: "Producto Ejemplo 6",
+    descripcion: "Descripción corta del producto. Materiales, talla, etc.",
+    precio: 5990,
+    categoria: "Categoría C",
+    imagen: "https://placehold.co/400x400/e8f4e8/2d6a2d?text=Foto+6",
+  },
+];
