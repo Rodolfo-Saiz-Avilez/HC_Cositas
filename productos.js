@@ -17,7 +17,7 @@ const PRODUCTOS = [
     descripcion: "Cuida tus manos con la Crema de Manos hidratante y perfumante de Lattafa",
     precio: 1000,
     categoria: "Categoría A",
-    imagen: "https://placehold.co/400x400/e8f4f0/2d6a4f?text=Foto+1",
+    imagen: "https://res.cloudinary.com/djxaljdf4/image/upload/f_auto,q_auto/01_CremaYara_rhojhd",
   },
   {
     id: 2,
