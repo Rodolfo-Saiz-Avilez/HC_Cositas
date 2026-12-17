@@ -1,0 +1,14 @@
+nombre;descripcion;precio;categoria_id;imagen_url;stock;publicado
+Cepillo de Baño;;1500;1;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486306/WhatsApp_Image_2026-12-17_at_02.35.30_1_o4vvoa.jpg;3; TRUE 
+Encrespador de Cabello;;2000;2;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486306/WhatsApp_Image_2026-12-17_at_02.35.29_caifmb.jpg;4; TRUE 
+Gorro de ducha Bebe;;1000;2;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486307/WhatsApp_Image_2026-12-17_at_02.35.30_zuxaja.jpg;5; TRUE 
+Carpetas;;500;4;;8; TRUE 
+Cintillos de Algodón;;1000;2;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486307/WhatsApp_Image_2026-12-17_at_02.35.31_4_sv7hzu.jpg;4; TRUE 
+Llaveros peine y espejo;;1000;2;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486308/WhatsApp_Image_2026-12-17_at_02.01.19_1_ue23na.jpg;5; TRUE 
+Cepillo de Dientes;;1000;3;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486308/WhatsApp_Image_2026-12-17_at_02.01.19_u9jnrz.jpg;7; TRUE 
+Toallitas Húmedas;;1000;2;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486308/WhatsApp_Image_2026-12-17_at_02.01.19_2_s44oq1.jpg;6; TRUE 
+Máscaras Faciales;;1000;2;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486309/WhatsApp_Image_2026-12-17_at_02.01.20_1_b7vxni.jpg;24; TRUE 
+Pastilleros Infantiles;;500;3;;12; TRUE 
+Esponja Desmaquillante;;2000;2;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486307/WhatsApp_Image_2026-12-17_at_02.35.31_3_n9xdoe.jpg;1; TRUE 
+Bolso Labubu;;2000;4;;1; TRUE 
+Brainroots Armables;;1000;4;https://res.cloudinary.com/djxaljdf4/image/upload/v1797486306/WhatsApp_Image_2026-12-17_at_02.01.20_eteehu.jpg;5; TRUE 

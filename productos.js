@@ -10,14 +10,14 @@ const TIENDA = {
   moneda: "$",                   // Símbolo de moneda
 };
 
-const PRODUCTOS = [
+const PROD = [
   {
     id: 1,
     nombre: "Crema de Manos - Yara Lataffa",
     descripcion: "Cuida tus manos con la Crema de Manos hidratante y perfumante de Lattafa",
     precio: 1000,
     categoria: "Categoría A",
-    imagen: "https://res.cloudinary.com/djxaljdf4/image/upload/f_auto,q_auto/01_CremaYara_rhojhd",
+        imagen: "https://res.cloudinary.com/djxaljdf4/image/upload/f_auto,q_auto/01_CremaYara_rhojhd",
   },
   {
     id: 2,
